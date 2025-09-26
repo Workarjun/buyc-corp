@@ -1,0 +1,45 @@
+# ========================
+# Python / Flask
+# ========================
+*.pyc
+__pycache__/
+instance/
+*.sqlite
+*.db
+.env
+*.log
+
+# ========================
+# Node / React
+# ========================
+node_modules/
+build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.DS_Store
+
+# ========================
+# VS Code / IDE
+# ========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ========================
+# OS Files
+# ========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+
+
